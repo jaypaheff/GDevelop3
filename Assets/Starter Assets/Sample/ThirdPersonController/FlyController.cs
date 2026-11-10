@@ -3,8 +3,8 @@ using UnityEngine.InputSystem;
 
 public class FlyController : MonoBehaviour
 {
-    [SerializeField] private float moveSpeed = 10f;
-    [SerializeField] private float sprintSpeed = 25f;
+    [SerializeField] private float moveSpeed = 30f;
+    [SerializeField] private float sprintSpeed = 55f;
     [SerializeField] private float mouseSensitivity = 0.15f;
 
     [SerializeField] private Animator animator;
