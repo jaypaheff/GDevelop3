@@ -58,44 +58,59 @@ Material:
     - _BUILTIN_QueueOffset: 0
     - _Blend: 0
     - _CastShadows: 1
-    - _Caustic_Strength: 2
+    - _Caustic_Strength: 0.5
     - _Cull: 0
     - _Cutoff: 0
     - _CutoffSpeed: -0.4
-    - _Displacement_Amount: 0
-    - _Displacement_Scale: 1
-    - _Displacement_Speed: 0.1
+    - _Displacement_Amount: 0.15
+    - _Displacement_Scale: 1.5
+    - _Displacement_Speed: 0.3
     - _DstBlend: 10
     - _Edge_Offset: 20
     - _Foam_Cutoff: 0.6
     - _Frequency: 15
     - _MaxCutoff: 0
     - _MaxDist: 250
+<<<<<<< Updated upstream
     - _MaxWaveDist: 250
     - _NormalStrength: 0.5
+=======
+    - _MaxWaveDist: 100
+    - _NormalStrength: 0.34
+>>>>>>> Stashed changes
     - _Normal_Strength: 0.1
     - _Offset: 0.9
     - _QueueControl: 0
     - _QueueOffset: 0
     - _ReceiveShadows: 1
     - _ScreenSpaceReflections: 1
+<<<<<<< Updated upstream
     - _Speed: 0.5
+=======
+    - _Speed: 0.2
+>>>>>>> Stashed changes
     - _SrcBlend: 5
     - _Surface: 1
-    - _Tiling: 0.2
-    - _Transparency: 0.9
+    - _Tiling: 0.1
+    - _Transparency: 0.25
     - _UseFoam: 1
     - _Use_Foam: 1
+<<<<<<< Updated upstream
     - _WaveDist: 2
     - _WaveFrequency: 2
     - _WaveSpeed: 1
+=======
+    - _WaveDist: 0.5
+    - _WaveFrequency: 1.2
+    - _WaveSpeed: 0.3
+>>>>>>> Stashed changes
     - _Wave_Speed: 2
     - _WorkflowMode: 1
     - _ZTest: 4
     - _ZWrite: 1
     - _ZWriteControl: 1
     m_Colors:
-    - _Color: {r: 0, g: 0.25911346, b: 0.38679248, a: 1}
+    - _Color: {r: 0.49261305, g: 0.6747558, b: 0.8490566, a: 1}
     - _EdgeColor: {r: 0.0485938, g: 0.49056602, b: 0.4076798, a: 1}
     - _Edge_Color: {r: 0.2507565, g: 0.3301887, b: 0.28799033, a: 1}
     - _FoamColor: {r: 4, g: 4, b: 4, a: 1}
