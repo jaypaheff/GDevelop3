@@ -2619,7 +2619,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 400122, guid: 0646ceebc81f52a4e8a676e94ab46092, type: 3}
       propertyPath: m_LocalPosition.y
-<<<<<<< Updated upstream
+
       value: 0.068
       objectReference: {fileID: 0}
     - target: {fileID: 400122, guid: 0646ceebc81f52a4e8a676e94ab46092, type: 3}
@@ -2641,13 +2641,7 @@ PrefabInstance:
     - target: {fileID: 400122, guid: 0646ceebc81f52a4e8a676e94ab46092, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
       value: -122.061005
-=======
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 400122, guid: 0646ceebc81f52a4e8a676e94ab46092, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
->>>>>>> Stashed changes
+
       objectReference: {fileID: 0}
     - target: {fileID: 400124, guid: 0646ceebc81f52a4e8a676e94ab46092, type: 3}
       propertyPath: m_LocalScale.x
@@ -2753,15 +2747,15 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 100124, guid: 0646ceebc81f52a4e8a676e94ab46092, type: 3}
       insertIndex: -1
       addedObject: {fileID: 615901149}
-<<<<<<< Updated upstream
+
     - targetCorrespondingSourceObject: {fileID: 100122, guid: 0646ceebc81f52a4e8a676e94ab46092, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1325093340}
-=======
+
     - targetCorrespondingSourceObject: {fileID: 100124, guid: 0646ceebc81f52a4e8a676e94ab46092, type: 3}
       insertIndex: -1
       addedObject: {fileID: 615901153}
->>>>>>> Stashed changes
+
   m_SourcePrefab: {fileID: 100100000, guid: 0646ceebc81f52a4e8a676e94ab46092, type: 3}
 --- !u!1001 &324655959
 PrefabInstance:
@@ -3565,13 +3559,10 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 387308791}
   serializedVersion: 2
-<<<<<<< Updated upstream
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.84301, y: 56.22, z: -1495}
-=======
+
   m_LocalRotation: {x: -0.7071068, y: 0, z: 0, w: 0.7071068}
   m_LocalPosition: {x: 0, y: 51.6, z: -1532.6}
->>>>>>> Stashed changes
+
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3589,13 +3580,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b98f6704a53828745866801674cea013, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ThirdPersonCamera
-<<<<<<< Updated upstream
-  target: {fileID: 1270504900}
-  distance: 3
-=======
+
   target: {fileID: 1889873958}
   distance: 1
->>>>>>> Stashed changes
+
   height: 2
   mouseSensitivity: 0.15
   positionSmooth: 10
@@ -3947,13 +3935,10 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 398393391}
   serializedVersion: 2
-<<<<<<< Updated upstream
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.0625, y: 0.03999996, z: -0.25}
-=======
+
   m_LocalRotation: {x: -0.7071068, y: 0, z: 0, w: 0.7071068}
   m_LocalPosition: {x: 0, y: -0.4250002, z: -0.05000305}
->>>>>>> Stashed changes
+
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -9463,7 +9448,7 @@ Transform:
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-<<<<<<< Updated upstream
+
   m_Modification:
     serializedVersion: 3
     m_TransformParent: {fileID: 1135938471}
@@ -9533,58 +9518,7 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c1be3b57fb99b8f4d800d2901350113e, type: 3}
-=======
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 306.1631, y: -1, z: -1403.9}
-  m_LocalScale: {x: 5000, y: 5000, z: 5000}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &812654745
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 812654740}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7ac7410dc1665f74aa742a05da5c6cfd, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
---- !u!1 &828810144
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 828810145}
-  m_Layer: 0
-  m_Name: EnvelopeHoldPoint
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &828810145
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 828810144}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.0037, y: 0.0062, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1443236759}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
->>>>>>> Stashed changes
+
 --- !u!1001 &831476839
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -15906,7 +15840,7 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4836979645291404, guid: 7ea2fe6ab5e9eb8488b1f8a0fb80932c, type: 3}
   m_PrefabInstance: {fileID: 1246576774}
   m_PrefabAsset: {fileID: 0}
-<<<<<<< Updated upstream
+
 --- !u!1 &1265555376
 GameObject:
   m_ObjectHideFlags: 0
@@ -16067,8 +16001,7 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c4539176e3d94634ebe6be9b37a72b91, type: 3}
-=======
->>>>>>> Stashed changes
+
 --- !u!1001 &1282758783
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -20212,10 +20145,7 @@ Transform:
   m_LocalScale: {x: 500000, y: 211.91, z: 500000}
   m_ConstrainProportionsScale: 0
   m_Children: []
-<<<<<<< Updated upstream
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-=======
+
   m_Father: {fileID: 1135938471}
   m_LocalEulerAnglesHint: {x: 0, y: -180, z: 0}
 --- !u!4 &1443236759 stripped
@@ -20223,7 +20153,7 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 400004, guid: 0646ceebc81f52a4e8a676e94ab46092, type: 3}
   m_PrefabInstance: {fileID: 319584501}
   m_PrefabAsset: {fileID: 0}
->>>>>>> Stashed changes
+
 --- !u!1001 &1443499924
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -24101,7 +24031,7 @@ Transform:
   - {fileID: 1798506322}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-<<<<<<< Updated upstream
+
 --- !u!1001 &1866411466
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -24175,12 +24105,12 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 458858, guid: c4539176e3d94634ebe6be9b37a72b91, type: 3}
   m_PrefabInstance: {fileID: 1866411466}
-=======
+
 --- !u!4 &1889873958 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 400122, guid: 0646ceebc81f52a4e8a676e94ab46092, type: 3}
   m_PrefabInstance: {fileID: 319584501}
->>>>>>> Stashed changes
+
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &1914603725
 GameObject:
@@ -28923,10 +28853,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1850967117}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-<<<<<<< Updated upstream
---- !u!1001 &2123094103
-PrefabInstance:
-=======
+
 --- !u!1 &2125963045
 GameObject:
   m_ObjectHideFlags: 0
@@ -29069,7 +28996,7 @@ Rigidbody:
   m_CollisionDetection: 0
 --- !u!43 &2137297527
 Mesh:
->>>>>>> Stashed changes
+
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Modification:
@@ -29545,14 +29472,14 @@ SceneRoots:
   - {fileID: 1337544185}
   - {fileID: 1324121480}
   - {fileID: 1374680763}
-<<<<<<< Updated upstream
+
   - {fileID: 1429925246}
   - {fileID: 1529072089}
   - {fileID: 1761724339}
   - {fileID: 1265555377}
   - {fileID: 646535038}
   - {fileID: 325359337}
-=======
+
   - {fileID: 181146697}
   - {fileID: 2109478397}
   - {fileID: 1168116027}
@@ -29561,4 +29488,4 @@ SceneRoots:
   - {fileID: 262598750}
   - {fileID: 812654744}
   - {fileID: 2125963049}
->>>>>>> Stashed changes
+
