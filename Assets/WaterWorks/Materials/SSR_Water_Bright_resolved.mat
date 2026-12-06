@@ -20,7 +20,7 @@ Material:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: SSR_Water_Bright
+  m_Name: SSR_Water_Bright_resolved
   m_Shader: {fileID: -6465566751694194690, guid: 0ba09e3043034d64eba4c886a0dc5959, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
@@ -71,39 +71,24 @@ Material:
     - _Frequency: 15
     - _MaxCutoff: 0
     - _MaxDist: 250
-<<<<<<< Updated upstream
     - _MaxWaveDist: 250
     - _NormalStrength: 0.5
-=======
-    - _MaxWaveDist: 100
-    - _NormalStrength: 0.34
->>>>>>> Stashed changes
     - _Normal_Strength: 0.1
     - _Offset: 0.9
     - _QueueControl: 0
     - _QueueOffset: 0
     - _ReceiveShadows: 1
     - _ScreenSpaceReflections: 1
-<<<<<<< Updated upstream
     - _Speed: 0.5
-=======
-    - _Speed: 0.2
->>>>>>> Stashed changes
     - _SrcBlend: 5
     - _Surface: 1
     - _Tiling: 0.1
     - _Transparency: 0.25
     - _UseFoam: 1
     - _Use_Foam: 1
-<<<<<<< Updated upstream
     - _WaveDist: 2
     - _WaveFrequency: 2
     - _WaveSpeed: 1
-=======
-    - _WaveDist: 0.5
-    - _WaveFrequency: 1.2
-    - _WaveSpeed: 0.3
->>>>>>> Stashed changes
     - _Wave_Speed: 2
     - _WorkflowMode: 1
     - _ZTest: 4

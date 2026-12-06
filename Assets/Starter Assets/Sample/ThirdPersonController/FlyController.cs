@@ -82,7 +82,7 @@ public class FlyController : MonoBehaviour
         // Animator
         if (animator != null)
         {
-            animator.SetBool("flying", direction.sqrMagnitude > 0f);
+            
             animator.SetFloat("flyingDirectionX", flyingDirectionX);
         }
 
